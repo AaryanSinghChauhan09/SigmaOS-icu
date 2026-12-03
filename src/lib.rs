@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-icu: icu component model.
 //!
 //! Real implementation: icu_items, events, validation, deterministic storage.
