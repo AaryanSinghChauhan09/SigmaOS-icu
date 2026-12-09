@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-icu
 - **Description:** ICU
-- **Implementation:** Rust crate — 2 source file(s), ~95 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~474 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** icu: locale ID parser, keywords, fallback chains, bundle lookup (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
