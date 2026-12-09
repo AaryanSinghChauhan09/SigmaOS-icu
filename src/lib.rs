@@ -1,5 +1,11 @@
 //! SigmaOS-icu — backend-dispatch library.
+//!
+//! Plus an ICU-style locale model: BCP-47-ish ID parsing
+//! (language/script/region/variants, @keywords, -u- extensions),
+//! canonicalization, fallback chains, and bundle lookup.
 #![forbid(unsafe_code)]
+
+pub mod locale;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
