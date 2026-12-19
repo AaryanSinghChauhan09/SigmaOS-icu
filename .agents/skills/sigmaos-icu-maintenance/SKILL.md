@@ -1,6 +1,6 @@
 ---
 name: sigmaos-icu-maintenance
-description: Maintain SigmaOS-icu (system): ICU
+description: "Maintain SigmaOS-icu (system): ICU"
 ---
 
 # SigmaOS-icu Maintenance & Parity Skill
