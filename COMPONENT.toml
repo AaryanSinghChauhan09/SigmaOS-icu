@@ -7,7 +7,7 @@ description = "ICU-style locale identifier model — parsing, keywords, fallback
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-icu"]
 depends_on = []
 
 [maturity]
