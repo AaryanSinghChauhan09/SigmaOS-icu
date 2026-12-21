@@ -1,6 +1,6 @@
 # SigmaOS-icu
 
-- **Description:** ICU
+- **Description:** ICU-style locale identifier model — parsing, keywords, fallback chains
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~474 non-empty LOC
 - **Tests:** `tests/` present
