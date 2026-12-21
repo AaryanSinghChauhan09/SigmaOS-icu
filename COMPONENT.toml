@@ -3,7 +3,7 @@ name = "SigmaOS-icu"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "ICU"
+description = "ICU-style locale identifier model — parsing, keywords, fallback chains"
 upstream = []
 
 [contract]
