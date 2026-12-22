@@ -4,7 +4,7 @@ ICU
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-icu`
 - **Maturity:** Implemented
 - **Language:** rust
 
