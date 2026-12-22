@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** ICU
+- **Description:** ICU-style locale identifier model — parsing, keywords, fallback chains
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-icu` · Version `0.1.0` · Kind `localization` · Category `Localization`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
